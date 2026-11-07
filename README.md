@@ -20,12 +20,19 @@ sudo nano /etc/proxychains.conf
 Add your proxies: In the configuration file, you'll find a section for proxy servers. You can specify multiple proxies like this:
 
 socks5 127.0.0.1 9050  # Example: TOR
+
 http   proxy1.example.com 8080
+
 socks4 proxy2.example.com 1080
+
 socks5 proxy3.example.com 1080
+
 http   proxy4.example.com 8080
+
 socks5 proxy5.example.com 1080
+
 socks5 proxy6.example.com 1080
+
 socks5 proxy7.example.com 1080
 
 
