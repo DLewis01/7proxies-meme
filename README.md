@@ -5,7 +5,7 @@ Making memes a reality.
 
 Good luck, I'm behind 7 proxies!
 
-![7 proxies](image.jpg)
+![7 proxies](images.jpg)
 
 Steps:
 Install ProxyChains:
