@@ -8,7 +8,7 @@ Good luck, I'm behind 7 proxies!
 ![7 proxies](images.jpg)
 
 
-#Manual method (see below for a script that automates this)
+# Manual method (see below for a script that automates this)
 Steps:
 Install ProxyChains:
 
@@ -47,7 +47,7 @@ proxychains google-chrome
 
 
 
-#script
+# script (the easy way)
 
 I've automated the troublesome part of fetching the proxies and adding them to the configuration!
 
